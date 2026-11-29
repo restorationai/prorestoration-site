@@ -40,6 +40,19 @@ ProRestoration Services Inc. operates as a licensed contractor under California 
 
 When you authorize us to communicate with your insurance carrier, we act as a facilitating party, documenting the loss, providing photo evidence, and submitting required paperwork. We do not act as your public adjuster or legal representative, and we make no guarantees about claim outcomes. Final coverage determinations rest with your insurer.
 
+## SMS / Text Messaging Terms
+
+ProRestoration Services Inc. runs the ProRestoration Services customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** ProRestoration Services customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (661) 393-9306.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a dispute arises from services provided under a signed work-authorization agreement, both parties agree to first attempt resolution through direct written communication. If that fails, disputes will be handled in accordance with California law, with venue in Kern County. These terms do not waive any statutory rights you hold as a California consumer.
