@@ -65,7 +65,7 @@ export const brand = {
   googleMapsApiKey: "AIzaSyDrYnSuDu-hFvKHEcQCjwb-zsMebInPneU",
   // Analytics — set post-scaffold (scripts/analytics_set.py / create_ga4.py); no-op if empty
   ga4MeasurementId: "G-LQE0DXHG08",
-  clarityProjectId: "",
+  clarityProjectId: "zmci6hkrhs",
   logoUrl: "/images/logo.png",
   licenseNumbers: ["960566"] as string[],
   licenseAuthority: "Contractors State License Board (CSLB), State of California",
