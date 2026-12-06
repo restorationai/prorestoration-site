@@ -1,7 +1,7 @@
 ---
 archetype: "contact"
 title: "Contact ProRestoration Services | 24/7 Restoration in Bakersfield"
-h1: "Contact ProRestoration Services"
+h1: "Contact ProRestoration Services Inc"
 meta_description: "Call (661) 393-9306 for 24/7 emergency restoration in Bakersfield and surrounding areas. Free estimates. Direct insurance billing."
 primary_keyword: "prorestoration services contact"
 secondary_keywords: ["restoration company contact", "24/7 restoration phone", "emergency restoration near me"]
