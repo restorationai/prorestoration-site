@@ -732,11 +732,11 @@
   "published": "2026-09-23"
  },
  "/service-areas/shafter-ca/appliance-leak-cleanup/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/burst-pipe-repair/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/carpet-cleaning/": {
@@ -748,7 +748,7 @@
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/flood-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/general-contracting/": {
@@ -764,7 +764,7 @@
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/mold-remediation/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/odor-removal/": {
@@ -776,7 +776,7 @@
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/sewage-cleanup/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/smoke-damage-restoration/": {
@@ -784,7 +784,7 @@
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/storm-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/service-areas/shafter-ca/water-damage-restoration/": {
@@ -1024,7 +1024,7 @@
   "published": "2026-09-23"
  },
  "/services/basement-flooding-cleanup/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-26"
  },
  "/services/biohazard-cleanup/": {
@@ -1040,15 +1040,15 @@
   "published": "2026-07-08"
  },
  "/services/ceiling-water-damage-repair/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-26"
  },
  "/services/commercial-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-26"
  },
  "/services/contents-restoration-storage/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-23"
  },
  "/services/crawl-space-encapsulation/": {
@@ -1056,7 +1056,7 @@
   "published": "2026-09-23"
  },
  "/services/emergency-board-up-tarping/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-23"
  },
  "/services/emergency-plumbing/": {
@@ -1088,7 +1088,7 @@
   "published": "2026-09-26"
  },
  "/services/large-loss-response/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-26"
  },
  "/services/lead-paint-abatement/": {
@@ -1100,11 +1100,11 @@
   "published": "2026-07-08"
  },
  "/services/mold-remediation/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/services/odor-removal/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/services/post-construction-cleaning/": {
@@ -1120,15 +1120,15 @@
   "published": "2026-09-23"
  },
  "/services/sewage-cleanup/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/services/smoke-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/services/storm-damage-restoration/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-07-08"
  },
  "/services/trauma-scene-cleanup/": {
@@ -1144,7 +1144,7 @@
   "published": "2026-07-08"
  },
  "/services/water-leak-detection/": {
-  "modified": "2026-12-06",
+  "modified": "2026-12-07",
   "published": "2026-09-23"
  },
  "/terms/": {
