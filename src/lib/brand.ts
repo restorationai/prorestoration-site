@@ -91,7 +91,7 @@ export const brand = {
   // GBP rating fields — synced from the live Google Business Profile by
   // scripts/sync_brand_reviews.py; never hand-edited (real ratings only).
   gbpRatingValue: "4.8",
-  gbpReviewCount: "143",
+  gbpReviewCount: "144",
   gbpReviews: [
     { author: "Diane", rating: 5, text: "On this rainy day, Jack came to my rescue. My backyard was totally flooded and lapping at the patio. He hooked my sump pump up and made sure all was working. He was professional, friendly and extremely helpful. I can't thank him enough. Diane Lobre", when: "December 2026" },
     { author: "Donna", rating: 5, text: "The crew did a wonderful job cleaning up from our septic back up. . Thank you", when: "November 2026" },
