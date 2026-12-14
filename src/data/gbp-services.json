@@ -10,6 +10,7 @@
   ],
   "basement-flooding-cleanup": [
     "Basement Flood Cleanup",
+    "Flooded Basement Cleanup",
     "Sump Pump Failure Cleanup"
   ],
   "biohazard-cleanup": [
@@ -20,6 +21,7 @@
     "COVID-19, COVID, COVID19"
   ],
   "burst-pipe-repair": [
+    "Burst Pipe Plumber",
     "Burst Pipe Water Damage",
     "Frozen Pipe Water Damage"
   ],
@@ -29,6 +31,9 @@
   "emergency-board-up-tarping": [
     "Emergency Board Up",
     "Emergency Tarping"
+  ],
+  "emergency-plumbing": [
+    "Emergency Plumber"
   ],
   "emergency-water-removal": [
     "24/7 Emergency Water Cleanup",
