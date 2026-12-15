@@ -399,6 +399,10 @@
   "modified": "2026-12-06",
   "published": "2026-07-08"
  },
+ "/service-areas/delano-ca/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/delano-ca/sewage-cleanup/": {
   "modified": "2026-12-06",
   "published": "2026-07-08"
@@ -599,6 +603,10 @@
   "modified": "2026-12-06",
   "published": "2026-09-20"
  },
+ "/service-areas/mcfarland-ca/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-20"
+ },
  "/service-areas/mcfarland-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
   "published": "2026-09-20"
@@ -654,6 +662,10 @@
  "/service-areas/oildale-ca/reconstruction/": {
   "modified": "2026-12-06",
   "published": "2026-07-08"
+ },
+ "/service-areas/oildale-ca/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/oildale-ca/sewage-cleanup/": {
   "modified": "2026-12-06",
@@ -722,6 +734,10 @@
  "/service-areas/rosedale-ca/reconstruction/": {
   "modified": "2026-12-06",
   "published": "2026-07-08"
+ },
+ "/service-areas/rosedale-ca/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
  },
  "/service-areas/rosedale-ca/sewage-cleanup/": {
   "modified": "2026-12-06",
@@ -810,6 +826,22 @@
  "/service-areas/stallion-springs-ca/": {
   "modified": "2026-12-06",
   "published": "2026-10-12"
+ },
+ "/service-areas/stallion-springs-ca/burst-pipe-repair/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/stallion-springs-ca/fire-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/stallion-springs-ca/odor-removal/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/stallion-springs-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/stallion-springs-ca/water-damage-restoration/": {
   "modified": "2026-12-06",
