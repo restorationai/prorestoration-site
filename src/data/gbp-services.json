@@ -9,6 +9,7 @@
     "Asbestos & Lead Abatement"
   ],
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Basement Flood Cleanup",
     "Flooded Basement Cleanup",
     "Sump Pump Failure Cleanup"
@@ -98,7 +99,9 @@
     "Water Damage Mold Removal"
   ],
   "odor-removal": [
+    "Cigarette Smoke Odor Removal",
     "Odor Control & Deodorization",
+    "Pet Odor Removal",
     "Remove Pet Stains and Odors",
     "Smoke Odor Removal"
   ],
@@ -122,6 +125,9 @@
     "Emergency Storm Damage Repair",
     "Hurricane Damage Restoration",
     "Storm & Wind Damage Restoration"
+  ],
+  "trauma-scene-cleanup": [
+    "Crime Scene Cleanup"
   ],
   "water-damage-restoration": [
     "Carpet Water Damage",
